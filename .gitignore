@@ -1,0 +1,70 @@
+# ===================================================================
+# Java/Maven .gitignore
+#
+# A comprehensive gitignore for Spring Boot + Maven projects.
+# It ignores build artifacts, IDE-specific files, logs, and
+# other generated content.
+# ===================================================================
+
+### Build & Dependencies ###
+# Ignore Maven build output directory
+target/
+
+# Ignore Maven wrapper JAR, it's downloaded by the wrapper script
+.mvn/wrapper/maven-wrapper.jar
+
+# Ignore other Maven-generated files
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+dependency-reduced-pom.xml
+
+### IDEs ###
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse / Spring Tool Suite (STS)
+.classpath
+.project
+.settings/
+.apt_generated
+.factorypath
+.springBeans
+.sts4-cache
+
+# Visual Studio Code
+.vscode/
+
+# NetBeans
+nbproject/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+### OS & System Files ###
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+### Logs & Temporary Files ###
+*.log
+*.tmp
+*.swp
+*.bak
+
+# Local environment variables
+.env
+.env.*.local
